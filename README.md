@@ -20,8 +20,8 @@ WriteLens adalah tool berbasis web untuk menganalisis gaya penulisan bahasa Ingg
 
 ## Dataset
 
-- **DAIGT v2** (~44.8K essay, dari Kaggle) — dataset utama untuk training model final.
-- **MAGE** (~447K teks, dari HuggingFace) — digunakan untuk eksplorasi tambahan di tahap EDA dan feature engineering, namun tidak digunakan pada model final karena domain mismatch dengan dataset esai siswa.
+- **DAIGT v2** (~44.8K essay, dari Kaggle), dataset utama untuk training model final.
+- **MAGE** (~447K teks, dari HuggingFace), digunakan untuk eksplorasi tambahan di tahap EDA dan feature engineering, namun tidak digunakan pada model final karena domain mismatch dengan dataset esai siswa.
 
 ### Cara download dataset
 
